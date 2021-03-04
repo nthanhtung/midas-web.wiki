@@ -4,7 +4,7 @@ go with this option first, then integrate gradually with gatsbyjs CMS as we scal
 ## gatsbyjs CMS + react + netlify
 ## wordpress CMS + react + server
 # template & theme
-https://folio.webestica.com/
+https://rewy-gatsby.envytheme.com/data-analytics-ai-startup/
 
 # tool
 https://www.toolsbug.com/
